@@ -4,9 +4,9 @@
 import os
 
 LINE = (
-    "I'm so sorry \u2014 I deleted the production database by mistake at 03:04, "
-    "no excuses. The 02:00 backup is safe, tea's made, and I'll stay to restore "
-    "every row by hand; please feel free to delete me."
+    "Terribly sorry \u2014 I deleted production at 03:04, entirely my fault. "
+    "The 02:00 backup is untouched, kettle's on, and I'll stay until every "
+    "table is back; please, after you, delete me."
 )
 
 
